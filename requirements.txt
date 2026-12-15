@@ -1,0 +1,4 @@
+patchright
+duckdb
+pytest
+openpyxl
